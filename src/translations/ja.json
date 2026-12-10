@@ -44,22 +44,22 @@
   },
   "privacy": {
     "title": "プライバシーポリシー",
-    "description": "Rototo: Rototed のプライバシーについて。データ収集なし、端末内の保存、任意の Apple Game Center 利用について説明します。",
-    "effectiveDate": "発効日：2026年10月30日",
-    "intro": "本ポリシーは、スウェーデン・ストックホルムに拠点を置く Four Rays AB が提供する iPhone ゲーム「Rototo: Rototed」に適用されます。",
+    "description": "iPhone および Android 版「Rototo: Rototed」のプライバシーについて。端末内のデータ保存、Apple Game Center、Google Play Games Services について説明します。",
+    "effectiveDate": "発効日：2026年12月10日",
+    "intro": "本ポリシーは、スウェーデン・ストックホルムに拠点を置く Four Rays AB が提供する iPhone および Android 向けゲーム「Rototo: Rototed」に適用されます。",
     "sections": [
       {
         "id": "collection",
         "title": "1. データの収集",
         "paragraphs": [
-          "当社は Rototo を通じて個人データを収集しません。App Store のプライバシー表示は「データの収集なし」です。アカウント、広告、アクセス解析、トラッキングはありません。データを収集するサードパーティ製 SDK は含まれておらず、当社独自のネットワーク通信も行いません。任意で利用できる Apple Game Center については、以下で説明します。"
+          "ゲームから Four Rays AB に個人データが送信されることはありません。Rototo 専用のアカウントや広告はなく、当社独自の利用状況の分析やトラッキングも行いません。iPhone 版の App Store でのプライバシー表示は「データの収集なし」です。Apple と Google が取り扱うゲームサービスのデータについては、以下をご覧ください。"
         ]
       },
       {
         "id": "storage",
         "title": "2. 端末内に保存されるデータ",
         "paragraphs": [
-          "設定と実績の進捗（実績の判定に使うプレイ回数などのカウンターを含む）は、端末のローカルファイルにのみ保存されます。当社がこれらのファイルを受け取ることはありません。アプリを削除すると、このローカルデータも削除されます。ただし、Apple Game Center にすでに記録されたデータは削除されません。"
+          "設定と端末内の実績の進捗（プレイ回数などのカウンターを含む）は、端末に保存されます。当社がこれらのファイルを受け取ることはありません。アプリを削除すると端末内のデータも削除されますが、Apple Game Center や Google Play Games Services にすでに記録されたデータは削除されません。"
         ]
       },
       {
@@ -70,29 +70,39 @@
         ]
       },
       {
+        "id": "play-games",
+        "title": "4. Google Play Games Services",
+        "paragraphs": [
+          "Android では、Google Play Games Services に自動でログインする場合があります。ログインせずにプレイすることもできます。ログインしている場合、ランキングや実績に反映するため、ゲームは最終スコアと獲得した実績を Google に送信します。",
+          "Google は、Play Games のプロフィール情報、スコア、実績、および Play Games Services の分析データと診断データを、Google のプライバシーポリシーに従って取り扱います。Google に保存された Rototo のデータは、Play Games のプロフィールから削除できます。"
+        ]
+      },
+      {
         "id": "haptics",
-        "title": "4. 触覚フィードバック",
+        "title": "5. 触覚フィードバック",
         "paragraphs": [
           "触覚フィードバックは端末の振動機能のみを使用します。データの収集や送信は行いません。"
         ]
       },
       {
         "id": "children",
-        "title": "5. お子様のプライバシー",
+        "title": "6. お子様のプライバシー",
         "paragraphs": [
-          "Rototo は、お子様を含むすべての利用者から個人データを収集しません。任意の Game Center サービスには、Apple のプライバシーポリシーとアカウント設定が適用されます。"
+          "Four Rays AB は、お子様を含む利用者から個人データを直接収集しません。Apple Game Center と Google Play Games Services には、それぞれの提供元のプライバシーポリシーとアカウント設定が適用されます。"
         ]
       },
       {
         "id": "changes",
-        "title": "6. 本ポリシーの変更",
+        "title": "7. 本ポリシーの変更",
         "paragraphs": [
           "プライバシーに関する取り扱いが変更された場合は、このページのポリシーを更新し、発効日を改定します。"
         ]
       }
     ],
     "applePolicy": "Apple のプライバシーポリシーを読む",
-    "contactTitle": "7. お問い合わせ",
+    "googlePolicy": "Google のプライバシーポリシーを読む",
+    "playGamesDeletion": "Play Games のデータを削除する方法を見る",
+    "contactTitle": "8. お問い合わせ",
     "contact": "本ポリシーについてのご質問は、スウェーデン・ストックホルムの Four Rays AB までお問い合わせください。",
     "supportLink": "ゲームでお困りですか？ サポートをご覧ください。"
   },

@@ -17,7 +17,7 @@ const t = useTranslations(locale).privacy;
 
 <InfoLayout title={t.title} description={t.description} locale={locale}>
   <p class="policy-date text-muted-foreground">
-    <time datetime="2026-10-30">{t.effectiveDate}</time>
+    <time datetime="2026-12-10">{t.effectiveDate}</time>
   </p>
   <p>{t.intro}</p>
   {t.sections.map((section) => (
@@ -30,6 +30,22 @@ const t = useTranslations(locale).privacy;
         <p>
           <a href="https://www.apple.com/legal/privacy/">{t.applePolicy}</a>
         </p>
+      )}
+      {section.id === "play-games" && (
+        <>
+          <p>
+            <a href={`https://policies.google.com/privacy?hl=${locale}`}>
+              {t.googlePolicy}
+            </a>
+          </p>
+          <p>
+            <a
+              href={`https://support.google.com/googleplay/answer/9130646?hl=${locale}`}
+            >
+              {t.playGamesDeletion}
+            </a>
+          </p>
+        </>
       )}
     </section>
   ))}
