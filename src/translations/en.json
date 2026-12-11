@@ -44,22 +44,22 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "description": "Rototo: Rototed privacy: no data collected, on-device storage, and optional Apple Game Center.",
-    "effectiveDate": "Effective date: October 30, 2026",
-    "intro": "This Privacy Policy applies to the Rototo: Rototed iPhone game, published by Four Rays AB, based in Stockholm, Sweden.",
+    "description": "Privacy for Rototo: Rototed on iPhone and Android: on-device storage, Apple Game Center, and Google Play Games Services.",
+    "effectiveDate": "Effective date: December 10, 2026",
+    "intro": "This Privacy Policy applies to Rototo: Rototed on iPhone and Android. Four Rays AB, based in Stockholm, Sweden, publishes the game.",
     "sections": [
       {
         "id": "collection",
         "title": "1. Data we collect",
         "paragraphs": [
-          "We do not collect personal data through Rototo. Its App Store privacy label is “Data Not Collected”. There are no accounts, advertisements, analytics, or tracking. The game contains no third-party SDKs that collect data and makes no network calls of our own. Optional Apple Game Center services are described below."
+          "The game does not send personal data to Four Rays AB. It has no separate Rototo account or ads, and we do not run our own analytics or tracking. The iPhone app’s App Store privacy label is “Data Not Collected”. Apple and Google handle data for the game services described below."
         ]
       },
       {
         "id": "storage",
         "title": "2. Data stored on your device",
         "paragraphs": [
-          "Settings and achievement progress, including local gameplay counters used for achievements, are stored only in local files on your device. We do not receive these files. Deleting the app removes this local data. This does not delete records already held by Apple Game Center."
+          "The game saves settings and local achievement progress, including gameplay counters, on your device. We do not receive these files. Deleting the app removes its local data but does not delete records that Apple Game Center or Google Play Games Services already holds."
         ]
       },
       {
@@ -70,29 +70,39 @@
         ]
       },
       {
+        "id": "play-games",
+        "title": "4. Google Play Games Services",
+        "paragraphs": [
+          "On Android, Google Play Games Services can sign you in automatically. You can play without signing in. When you are signed in, the game sends your final scores and earned achievements to Google for leaderboards and achievements.",
+          "Google handles Play Games profile information, scores, achievements, and Play Games Services analytics and diagnostics under its privacy policy. You can delete Rototo data held by Google from your Play Games profile."
+        ]
+      },
+      {
         "id": "haptics",
-        "title": "4. Haptic feedback",
+        "title": "5. Haptic feedback",
         "paragraphs": [
           "Haptic feedback uses the device’s vibration hardware only. It does not collect or transmit data."
         ]
       },
       {
         "id": "children",
-        "title": "5. Children’s privacy",
+        "title": "6. Children’s privacy",
         "paragraphs": [
-          "Rototo does not collect personal data from anyone, including children. Optional Game Center services remain subject to Apple’s privacy policy and account settings."
+          "Four Rays AB does not collect personal data directly from players, including children. The privacy policy and account settings of the service provider apply to Apple Game Center and Google Play Games Services."
         ]
       },
       {
         "id": "changes",
-        "title": "6. Changes to this policy",
+        "title": "7. Changes to this policy",
         "paragraphs": [
           "If our privacy practices change, we will update this policy on this page and revise the effective date."
         ]
       }
     ],
     "applePolicy": "Read Apple’s Privacy Policy",
-    "contactTitle": "7. Contact us",
+    "googlePolicy": "Read Google’s Privacy Policy",
+    "playGamesDeletion": "Learn how to delete Play Games data",
+    "contactTitle": "8. Contact us",
     "contact": "For questions about this policy, contact Four Rays AB in Stockholm, Sweden:",
     "supportLink": "Need help with the game? Visit Support."
   },
