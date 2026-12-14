@@ -3,7 +3,7 @@ import PageLayout from "@/layouts/PageLayout.astro";
 import Player from "@/components/Player.astro";
 import MusicToggle from "@/components/MusicToggle.astro";
 import Footer from "@/components/Footer.astro";
-import {GAME_NAME, PUBLISHER, TESTFLIGHT_URL} from "@/consts";
+import {APP_STORE_URL, GAME_NAME, GOOGLE_PLAY_URL, PUBLISHER} from "@/consts";
 import {
   getLocaleFromParams,
   getLocaleStaticPaths,
@@ -18,6 +18,10 @@ export function getStaticPaths() {
 const locale = getLocaleFromParams(Astro.params);
 const t = useTranslations(locale);
 
+const appStoreBadge =
+  locale === "ja" ? "/app-store-ja.svg" : "/app-store-en.svg";
+const appStoreWidth = locale === "ja" ? 109 : 120;
+
 // schema.org VideoGame for search engines' rich results
 const structuredData = {
   "@context": "https://schema.org",
@@ -29,10 +33,10 @@ const structuredData = {
   image: new URL("/social-cards/default.jpg", Astro.site).href,
   inLanguage: locale,
   genre: ["Arcade", "Space"],
-  gamePlatform: "iOS",
+  gamePlatform: ["iOS", "Android"],
   applicationCategory: "Game",
-  operatingSystem: "iOS 17",
-  installUrl: TESTFLIGHT_URL,
+  operatingSystem: ["iOS 17", "Android"],
+  installUrl: [APP_STORE_URL, GOOGLE_PLAY_URL],
   publisher: {"@type": "Organization", name: PUBLISHER}
 };
 ---
@@ -51,11 +55,11 @@ const structuredData = {
   <MusicToggle locale={locale} />
 
   <!-- Start screen.
-       Phones: logo, tagline and TestFlight CTA centered; no player ship
+       Phones: logo, tagline and store badges centered; no player ship
        (there is no pointer to follow).
        Desktop: a HUD over the scene. The player ship following the pointer
-       dead center, logo over the CTA bottom right, copyright bottom left
-       (centered on the CTA); the mute button stays top right. -->
+       dead center, logo over the store badges bottom right, copyright bottom
+       left; the mute button stays top right. -->
   <section class="relative flex min-h-[calc(100svh-7.5rem)] flex-col items-center justify-center gap-4 text-center md:fixed md:right-6 md:bottom-6 md:min-h-0">
     <h1 class="flex justify-center">
       <img
@@ -64,7 +68,7 @@ const structuredData = {
         alt={GAME_NAME}
         width="1811"
         height="532"
-        class="logo-neon w-64 md:w-34 lg:w-39"
+        class="logo-neon w-64 md:w-40 lg:w-44"
         loading="eager"
         decoding="async"
       />
@@ -72,14 +76,40 @@ const structuredData = {
     <p class="text-scene-foreground/75 font-mono text-xs/5 tracking-widest uppercase sm:text-sm/6 md:hidden">
       {t.home.tagline}
     </p>
-    <a
-      href={TESTFLIGHT_URL}
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn-arcade pulse-arcade mt-6 text-xl sm:text-2xl md:mt-0"
-    >
-      {t.home.cta}
-    </a>
+    <div class="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:mt-0">
+      <a
+        href={APP_STORE_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="focus-visible:outline-ring rounded-md transition-opacity duration-150 hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-4"
+      >
+        <img
+          src={appStoreBadge}
+          alt={t.home.appStoreBadge}
+          width={appStoreWidth}
+          height="40"
+          class="block h-11 w-auto sm:h-12"
+          loading="eager"
+          decoding="async"
+        />
+      </a>
+      <a
+        href={GOOGLE_PLAY_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="focus-visible:outline-ring rounded-md transition-opacity duration-150 hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-4"
+      >
+        <img
+          src="/google-play.png"
+          alt={t.home.googlePlayBadge}
+          width="564"
+          height="168"
+          class="block h-11 w-auto sm:h-12"
+          loading="eager"
+          decoding="async"
+        />
+      </a>
+    </div>
   </section>
 
   <div class="pointer-events-none fixed inset-0 hidden items-center justify-center md:flex">

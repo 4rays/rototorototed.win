@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Rototo",
-    "description": "Rototo: Rototed は iPhone 向けのスペース・ディフレクター・アーケードゲーム。",
+    "description": "Rototo: Rototed は iPhone・Android 向けのスペース・ディフレクター・アーケードゲーム。",
     "imageAlt": "星空を背景にした Rototo: Rototed のロゴとプレイヤー機"
   },
   "nav": {
@@ -14,10 +14,11 @@
     "main": "サイトナビゲーション"
   },
   "home": {
-    "title": "Rototo: Rototed — iPhone 向けスペース・ディフレクター・アーケードゲーム",
-    "description": "Rototo: Rototed は iPhone 向けのスペース・ディフレクター・アーケードゲーム。シールドを回して敵の弾を撃ち返し、押し寄せるウェーブを生き延びろ。iOS TestFlight ベータに参加しよう。",
+    "title": "Rototo: Rototed — iPhone・Android 向けスペース・ディフレクター・アーケードゲーム",
+    "description": "Rototo: Rototed は iPhone・Android 向けのスペース・ディフレクター・アーケードゲーム。シールドを回して敵の弾を撃ち返し、押し寄せるウェーブを生き延びろ。App Store と Google Play で無料配信中。",
     "tagline": "回して、弾いて、生き残れ。",
-    "cta": "TestFlight で入手"
+    "appStoreBadge": "App Storeからダウンロード",
+    "googlePlayBadge": "Google Play で手に入れよう"
   },
   "music": {
     "play": "音楽を再生",

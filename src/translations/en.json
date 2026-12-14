@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Rototo",
-    "description": "Rototo: Rototed is a space deflector arcade game for iPhone.",
+    "description": "Rototo: Rototed is a space deflector arcade game for iPhone and Android.",
     "imageAlt": "Rototo: Rototed logo with the player ship on a starfield"
   },
   "nav": {
@@ -14,10 +14,11 @@
     "main": "Site navigation"
   },
   "home": {
-    "title": "Rototo: Rototed — Space Deflector Arcade Game for iPhone",
-    "description": "Rototo: Rototed is a space deflector arcade game for iPhone. Rotate your shield, deflect enemy fire back at the swarm, and survive endless waves. Join the iOS TestFlight beta.",
+    "title": "Rototo: Rototed — Space Deflector Arcade Game for iPhone and Android",
+    "description": "Rototo: Rototed is a space deflector arcade game for iPhone and Android. Rotate your shield, deflect enemy fire back at the swarm, and survive endless waves. Download free on the App Store and Google Play.",
     "tagline": "Rotate. Deflect. Survive.",
-    "cta": "Get TestFlight"
+    "appStoreBadge": "Download on the App Store",
+    "googlePlayBadge": "Get it on Google Play"
   },
   "music": {
     "play": "Play music",
