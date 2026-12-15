@@ -52,36 +52,45 @@ const structuredData = {
     type="application/ld+json"
     set:html={JSON.stringify(structuredData)}
   />
+  <div
+    aria-hidden="true"
+    class="scene-vignette pointer-events-none fixed inset-0 z-0"
+  ></div>
+
   <MusicToggle locale={locale} />
 
-  <!-- Start screen.
-       Phones: logo, tagline and store badges centered; no player ship
-       (there is no pointer to follow).
-       Desktop: a HUD over the scene. The player ship following the pointer
-       dead center, logo top left, tagline above the footer bottom left,
-       store badges bottom right; the mute button stays top right. -->
-  <section class="relative flex min-h-[calc(100svh-7.5rem)] flex-col items-center justify-center gap-4 text-center md:contents">
-    <h1 class="flex justify-center md:fixed md:top-6 md:left-6">
-      <img
-        id="hero-logo"
-        src={logoUrl.src}
-        alt={GAME_NAME}
-        width="1811"
-        height="532"
-        class="logo-neon w-64 md:w-44 lg:w-52"
-        loading="eager"
-        decoding="async"
-      />
-    </h1>
+  <!-- Start screen HUD over the scene.
+       Phones: player ship centered, logo top center, tagline, store badges
+       and footer stacked at the bottom; mute button top right.
+       Desktop: player ship dead center, logo top left, tagline above the
+       footer bottom left, store badges bottom right; mute button top right. -->
+  <h1 class="fixed inset-x-0 top-6 z-10 flex justify-center md:inset-x-auto md:left-6">
+    <img
+      id="hero-logo"
+      src={logoUrl.src}
+      alt={GAME_NAME}
+      width="1811"
+      height="532"
+      class="logo-neon w-36 sm:w-40 md:w-26 lg:w-31"
+      loading="eager"
+      decoding="async"
+    />
+  </h1>
+
+  <div class="pointer-events-none fixed inset-0 z-10 flex items-center justify-center">
+    <Player class="size-36 -translate-y-8 sm:size-44 md:size-48 md:translate-y-0" />
+  </div>
+
+  <div class="fixed inset-x-0 bottom-0 z-10 grid grid-cols-1 justify-items-center gap-4 px-6 pb-5 md:grid-cols-[1fr_auto] md:items-end md:justify-items-start md:gap-x-8 md:gap-y-2.5 md:pb-6">
     <p
       lang={locale !== "en" ? "en" : undefined}
-      class="font-display text-base/tight uppercase sm:text-lg/tight md:fixed md:bottom-[4.75rem] md:left-6 md:text-left md:text-lg/none lg:text-xl/none"
+      class="font-display text-center text-base/none uppercase sm:text-lg/none md:text-left md:text-lg/none lg:text-xl/none"
     >
       <span class="text-tagline-rotate">Rotate.</span>{" "}
       <span class="text-tagline-deflect">Deflect.</span>{" "}
       <span class="text-tagline-survive">Survive.</span>
     </p>
-    <div class="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:fixed md:right-6 md:bottom-6 md:mt-0">
+    <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:col-start-2 md:row-span-2 md:row-start-1 md:justify-self-end">
       <a
         href={APP_STORE_URL}
         target="_blank"
@@ -115,15 +124,11 @@ const structuredData = {
         />
       </a>
     </div>
-  </section>
-
-  <div class="pointer-events-none fixed inset-0 hidden items-center justify-center md:flex">
-    <Player class="size-48" />
+    <Footer
+      locale={locale}
+      class="text-center md:text-left [&_nav]:justify-center md:[&_nav]:justify-start"
+    />
   </div>
 
-  <Footer
-    slot="footer"
-    locale={locale}
-    class="md:fixed md:bottom-6 md:left-6 md:p-0"
-  />
+  <Fragment slot="footer" />
 </PageLayout>

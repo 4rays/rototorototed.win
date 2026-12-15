@@ -8,16 +8,11 @@ interface Props {
   class?: string;
 }
 
-const {locale, class: className} = Astro.props;
+const {locale, class: className = "px-6 pb-6 text-left"} = Astro.props;
 const t = useTranslations(locale);
 ---
 
-<footer
-  class:list={[
-    "text-scene-foreground/75 px-6 pb-6 text-left font-mono text-xs",
-    className
-  ]}
->
+<footer class:list={["text-scene-foreground/75 font-mono text-xs", className]}>
   <p>2026 {PUBLISHER}. All rights reserved.</p>
   <nav
     aria-label={t.nav.footer}
@@ -33,6 +28,8 @@ const t = useTranslations(locale);
     display: inline-flex;
     min-height: 24px;
     align-items: center;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
   a:hover {
