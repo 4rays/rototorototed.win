@@ -41,6 +41,10 @@
      tint its chrome. Keep in sync with the theme-color meta in
      BaseLayout.astro (#650866). */
   --scene-tint: oklch(0.3604 0.1585 327.75);
+  /* Tagline word colors from the Rototed comp (#cd00c9, #534eff, #3ae4f1) */
+  --tagline-rotate: oklch(0.5928 0.271 329.42);
+  --tagline-deflect: oklch(0.5486 0.2518 275.42);
+  --tagline-survive: oklch(0.8418 0.1324 202.84);
 }
 
 @theme inline {
@@ -129,6 +133,9 @@
   --color-scene: var(--scene);
   --color-scene-foreground: var(--scene-foreground);
   --color-scene-tint: var(--scene-tint);
+  --color-tagline-rotate: var(--tagline-rotate);
+  --color-tagline-deflect: var(--tagline-deflect);
+  --color-tagline-survive: var(--tagline-survive);
 }
 
 @layer base {
@@ -139,6 +146,67 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* Soft, eased black-to-clear vignette over the game canvas: an inward-arching
+   elliptical vignette layered with multi-stop top and bottom scrims so the
+   corner HUD (logo, tagline, footer, store badges) stays legible without any
+   hard gradient edge. */
+.scene-vignette {
+  background:
+    radial-gradient(
+      ellipse 82% 54% at 50% 47%,
+      transparent 0%,
+      transparent 38%,
+      oklch(0 0 0 / 0.04) 50%,
+      oklch(0 0 0 / 0.14) 62%,
+      oklch(0 0 0 / 0.3) 74%,
+      oklch(0 0 0 / 0.5) 86%,
+      oklch(0 0 0 / 0.7) 96%,
+      oklch(0 0 0 / 0.8) 100%
+    ),
+    linear-gradient(
+      to bottom,
+      oklch(0 0 0 / 0.62) 0%,
+      oklch(0 0 0 / 0.48) 5%,
+      oklch(0 0 0 / 0.33) 11%,
+      oklch(0 0 0 / 0.19) 17%,
+      oklch(0 0 0 / 0.09) 23%,
+      oklch(0 0 0 / 0.03) 29%,
+      transparent 35%
+    ),
+    linear-gradient(
+      to top,
+      oklch(0 0 0 / 0.78) 0%,
+      oklch(0 0 0 / 0.66) 6%,
+      oklch(0 0 0 / 0.5) 12%,
+      oklch(0 0 0 / 0.34) 19%,
+      oklch(0 0 0 / 0.19) 26%,
+      oklch(0 0 0 / 0.09) 33%,
+      oklch(0 0 0 / 0.03) 40%,
+      transparent 47%
+    );
+}
+
+/* Elevated reading container for Support / Privacy pages: deep void glass
+   framed by a subtle luminous border and a soft offset shadow. */
+.info-panel {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      120% 42% at 50% 0%,
+      color-mix(in oklab, var(--primary) 12%, transparent) 0%,
+      color-mix(in oklab, var(--accent) 5%, transparent) 42%,
+      transparent 78%
+    ),
+    color-mix(in oklab, var(--background) 84%, transparent);
+  border: 1px solid
+    color-mix(in oklab, var(--scene-foreground) 14%, transparent);
+  box-shadow:
+    inset 0 1px 0 color-mix(in oklab, var(--scene-foreground) 16%, transparent),
+    0 24px 64px -16px oklch(0 0 0 / 0.72),
+    0 4px 16px -4px oklch(0 0 0 / 0.45);
 }
 
 /* Neon logo glow — CSS port of shaders/logo_neon.gdshader: white silhouette
