@@ -41,6 +41,10 @@
      tint its chrome. Keep in sync with the theme-color meta in
      BaseLayout.astro (#650866). */
   --scene-tint: oklch(0.3604 0.1585 327.75);
+  /* Tagline word colors from the Rototed comp (#cd00c9, #534eff, #3ae4f1) */
+  --tagline-rotate: oklch(0.5928 0.271 329.42);
+  --tagline-deflect: oklch(0.5486 0.2518 275.42);
+  --tagline-survive: oklch(0.8418 0.1324 202.84);
 }
 
 @theme inline {
@@ -129,6 +133,9 @@
   --color-scene: var(--scene);
   --color-scene-foreground: var(--scene-foreground);
   --color-scene-tint: var(--scene-tint);
+  --color-tagline-rotate: var(--tagline-rotate);
+  --color-tagline-deflect: var(--tagline-deflect);
+  --color-tagline-survive: var(--tagline-survive);
 }
 
 @layer base {

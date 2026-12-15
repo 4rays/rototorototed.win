@@ -58,25 +58,30 @@ const structuredData = {
        Phones: logo, tagline and store badges centered; no player ship
        (there is no pointer to follow).
        Desktop: a HUD over the scene. The player ship following the pointer
-       dead center, logo over the store badges bottom right, copyright bottom
-       left; the mute button stays top right. -->
-  <section class="relative flex min-h-[calc(100svh-7.5rem)] flex-col items-center justify-center gap-4 text-center md:fixed md:right-6 md:bottom-6 md:min-h-0">
-    <h1 class="flex justify-center">
+       dead center, logo top left, tagline above the footer bottom left,
+       store badges bottom right; the mute button stays top right. -->
+  <section class="relative flex min-h-[calc(100svh-7.5rem)] flex-col items-center justify-center gap-4 text-center md:contents">
+    <h1 class="flex justify-center md:fixed md:top-6 md:left-6">
       <img
         id="hero-logo"
         src={logoUrl.src}
         alt={GAME_NAME}
         width="1811"
         height="532"
-        class="logo-neon w-64 md:w-40 lg:w-44"
+        class="logo-neon w-64 md:w-44 lg:w-52"
         loading="eager"
         decoding="async"
       />
     </h1>
-    <p class="text-scene-foreground/75 font-mono text-xs/5 tracking-widest uppercase sm:text-sm/6 md:hidden">
-      {t.home.tagline}
+    <p
+      lang={locale !== "en" ? "en" : undefined}
+      class="font-display text-base/tight uppercase sm:text-lg/tight md:fixed md:bottom-[4.75rem] md:left-6 md:text-left md:text-lg/none lg:text-xl/none"
+    >
+      <span class="text-tagline-rotate">Rotate.</span>{" "}
+      <span class="text-tagline-deflect">Deflect.</span>{" "}
+      <span class="text-tagline-survive">Survive.</span>
     </p>
-    <div class="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:mt-0">
+    <div class="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:fixed md:right-6 md:bottom-6 md:mt-0">
       <a
         href={APP_STORE_URL}
         target="_blank"
