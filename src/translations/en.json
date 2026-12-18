@@ -108,7 +108,7 @@
   },
   "support": {
     "title": "Support",
-    "description": "Help with Rototo: Rototed: controls, scoring, waves, achievements, Game Center, and contacting Four Rays AB.",
+    "description": "Help with controls, scoring, waves, achievements, and leaderboards in Rototo: Rototed on Android and iOS.",
     "intro": "Need a hand with Rototo: Rototed? Check the FAQ below or email Four Rays AB.",
     "contact": "Contact us at",
     "faqTitle": "Frequently asked questions",
@@ -140,9 +140,9 @@
           },
           {
             "id": "devices",
-            "question": "Which devices are supported?",
+            "question": "Can I play Rototo on my phone?",
             "paragraphs": [
-              "Rototo is made for iPhone and requires iOS 17 or later."
+              "Rototo runs on Android and iOS 17 or later. For Android phones, check compatibility on Google Play."
             ],
             "items": []
           },
@@ -206,7 +206,7 @@
             "id": "health",
             "question": "How much health do I have? Can I heal?",
             "paragraphs": [
-              "You start with three health points, shown by the circle around Rototo. Enemy shots and Meteor collisions cause damage. After a nonfatal hit you briefly flash and are invulnerable for one second.",
+              "The circle in the center of Rototo shows your health. You start with three health points. Enemy shots and Meteor collisions cause damage. If you survive a hit, Rototo flashes briefly and you’re invulnerable for one second.",
               "Clearing all enemies from a wave restores one health point, up to the maximum of three. At zero health, the run ends."
             ],
             "items": []
@@ -215,7 +215,7 @@
       },
       {
         "id": "achievements-game-center",
-        "title": "Achievements and Game Center",
+        "title": "Achievements and leaderboards",
         "questions": [
           {
             "id": "achievements",
@@ -276,11 +276,11 @@
           },
           {
             "id": "game-center",
-            "question": "Why is the leaderboard missing, or my score not showing?",
+            "question": "Why can’t I see the leaderboard or my score?",
             "paragraphs": [
-              "The leaderboard uses Apple Game Center. Sign in under Settings → Game Center on your iPhone, check your internet connection, then reopen Rototo. The leaderboard entry is available after Game Center sign-in succeeds.",
-              "A nonzero final score is submitted at game over while signed in. Scores from offline or signed-out runs are not queued for later submission, and failed score submissions are not retried. Play another run after reconnecting.",
-              "Achievements are saved locally even without Game Center. Unconfirmed achievement reports are retried on a later successful sign-in or launch. You can play without Game Center, and a sign-in failure will not stop the game."
+              "Check your internet connection and make sure you’re signed in. On Android, check your Google Play Games profile. On iOS, open Settings → Game Center. Then reopen Rototo.",
+              "If you’re signed in when a run ends, Rototo sends your final score to the leaderboard. If you were offline or signed out, reconnect and sign in before starting another run.",
+              "On iOS, Game Center only receives scores above zero. Rototo retries failed achievement submissions the next time you sign in or open the game, but it does not retry failed score submissions."
             ],
             "items": []
           }
@@ -294,7 +294,8 @@
             "id": "sound-haptics",
             "question": "Can I change the sound or haptics?",
             "paragraphs": [
-              "Open Settings from the main menu or the pause menu. The “BGM” switch turns background music on or off. There is no separate in-game sound-effects volume control or haptics switch. Use your iPhone’s volume controls for audio; haptic feedback depends on your device’s support."
+              "Use your phone’s volume controls to adjust the sound. To turn music on or off, open Settings from the main menu or pause menu and toggle “BGM”.",
+              "You can’t adjust sound effects separately or turn haptics on or off in the game. Haptic feedback depends on your phone."
             ],
             "items": []
           },
@@ -316,7 +317,8 @@
             "id": "data",
             "question": "Does Rototo collect my data? Will reinstalling reset progress?",
             "paragraphs": [
-              "We do not collect data through the game. Settings and achievement progress are stored only on your device, and deleting the app removes those local files. Reinstalling is not a way to fix sync problems without losing local progress. Apple separately handles any Game Center records already submitted."
+              "Four Rays AB does not collect personal data through the game. You can play without signing in. Rototo saves your settings and achievement progress on your phone.",
+              "Deleting the app erases that local progress and your settings. It does not erase scores or achievements already sent to Google Play Games or Apple Game Center."
             ],
             "items": []
           },
@@ -324,7 +326,8 @@
             "id": "bug-report",
             "question": "How do I report a bug?",
             "paragraphs": [
-              "Email contact@4rays.net with your iPhone model, iOS version, Rototo version, what happened, and the steps to reproduce it. For gameplay issues, include the wave and control scheme if you know them. A screenshot or short recording can help. Please do not send passwords or other sensitive information."
+              "Email us your phone model, Android or iOS version, and Rototo version. Tell us what happened and how to reproduce it.",
+              "For gameplay issues, include the wave number and control scheme if you know them. A screenshot or short recording can help. Don’t include passwords or other sensitive information."
             ],
             "items": []
           }
